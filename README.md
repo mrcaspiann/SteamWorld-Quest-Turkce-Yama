@@ -2,7 +2,7 @@
 
 SteamWorld Quest için Türkçe yama. Diyaloglar, menüler, kartlar ve ara sahneler Türkçe. Tek tıkla kurulum ve kaldırma.
 
-**Hazırlayan:** [Mr. Caspian](https://steamcommunity.com/id/MrCaspian/) · **Steam rehberi:** [aç](https://steamcommunity.com/sharedfiles/filedetails/?id=3848775853)
+**Hazırlayan:** [Mr. Caspian](https://steamcommunity.com/id/MrCaspian/) · **Steam rehberi:** [aç](https://steamcommunity.com/sharedfiles/filedetails/?id=3862697489)
 
 ## Yama Hakkında
 
